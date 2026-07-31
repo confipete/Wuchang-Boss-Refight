@@ -17,7 +17,7 @@ An automated save manager and utility built with AutoHotkey (v1.1) designed for 
 
 ## Usage
 
-1. Place the script/executable in your desired directory alongside your save folders.
+1. Place the script/executable in the directory alongside your save folders.
 2. Run the tool and use the interface to select the boss save or progression checkpoint you want to load.
 3. Click **Start Game** to launch the game with the selected save active. Your original save is safely preserved in the `MAIN` directory and will be restored automatically after you close the game.
 
